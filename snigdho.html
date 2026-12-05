@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080817">
+<title>Sadman Samir Snigdho | Personal Zone</title>
+<style>
+:root{--bg:#080817;--panel:rgba(18,20,43,.78);--cyan:#00f5ff;--pink:#ff35c8;--purple:#9b5cff;--green:#39ff9c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#f7f7ff;background:radial-gradient(circle at 15% 10%,#251044 0,transparent 32%),radial-gradient(circle at 85% 30%,#082d40 0,transparent 30%),var(--bg);font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:35px 35px;z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}.hero{min-height:94vh;display:grid;place-items:center;text-align:center;padding:65px 0 45px;position:relative}
+.neon-card{position:relative;background:var(--panel);border:1px solid transparent;border-radius:28px;padding:34px;backdrop-filter:blur(14px);box-shadow:0 0 22px #00f5ff25,inset 0 0 25px #ff35c812;isolation:isolate}
+.neon-card:before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2px;background:linear-gradient(120deg,var(--cyan),var(--pink),var(--purple),var(--green),var(--cyan));background-size:300% 300%;animation:borderGlow 5s linear infinite;z-index:-1}
+.neon-card:after{content:"";position:absolute;inset:0;border-radius:inherit;background:#101127;z-index:-1}
+@keyframes borderGlow{0%{background-position:0% 50%;filter:hue-rotate(0)}100%{background-position:300% 50%;filter:hue-rotate(360deg)}}
+.avatar{width:160px;height:160px;object-fit:cover;border-radius:50%;border:4px solid var(--cyan);box-shadow:0 0 15px var(--cyan),0 0 35px var(--pink);margin-bottom:18px}
+h1{font-size:clamp(2rem,6vw,4rem);margin:8px 0;color:white;text-shadow:0 0 8px var(--cyan),0 0 22px var(--pink);animation:textPulse 2.5s infinite alternate}
+@keyframes textPulse{to{text-shadow:0 0 12px var(--pink),0 0 30px var(--cyan)}}
+.tag{color:#bdefff;letter-spacing:3px;text-transform:uppercase;font-size:.8rem}.bio{color:#d8d8ed;line-height:1.8;margin:18px auto;max-width:650px}.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.chip{border:1px solid #ffffff2c;border-radius:30px;padding:8px 13px;background:#ffffff0b;font-size:.9rem}
+.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.social{padding:11px 17px;border-radius:13px;border:1px solid var(--cyan);background:#00f5ff12;box-shadow:0 0 12px #00f5ff30;transition:.25s}.social:hover{transform:translateY(-4px);background:#ff35c822;border-color:var(--pink);box-shadow:0 0 18px var(--pink)}
+section{padding:38px 0 55px}.section-title{text-align:center;font-size:2rem;margin:0 0 25px;text-shadow:0 0 12px var(--cyan)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.panel{padding:24px}.panel h3{margin-top:0;color:#9ffaff}.muted{color:#c5c5da}.btn{border:0;border-radius:12px;padding:11px 17px;color:#071018;background:linear-gradient(100deg,var(--cyan),#8bffdc);font-weight:800;cursor:pointer;margin:5px;box-shadow:0 0 14px #00f5ff55}.btn.alt{background:linear-gradient(100deg,#ff63d6,#b48aff)}.btn:hover{transform:translateY(-2px)}input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #5b6b91;background:#090d22;color:white;margin:7px 0 12px;outline:none}input:focus{border-color:var(--cyan);box-shadow:0 0 10px #00f5ff55}
+#chatlog{height:245px;overflow:auto;padding:12px;background:#070b1b;border-radius:14px;border:1px solid #ffffff20;margin:12px 0}.msg{padding:9px 12px;border-radius:12px;margin:8px 0;max-width:90%;line-height:1.45}.bot{background:#24204b;border:1px solid #9b5cff55}.user{background:#073b43;margin-left:auto;border:1px solid #00f5ff66}.chatrow{display:flex;gap:8px}.chatrow input{margin:0}.chatrow button{white-space:nowrap}
+.game-status{font-size:1.2rem;color:#b8fff0;min-height:32px}.choices{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.balloon{position:fixed;bottom:-120px;width:32px;height:42px;border-radius:50% 50% 45% 45%;opacity:.5;z-index:-1;animation:floatUp linear infinite}.balloon:after{content:"";position:absolute;width:1px;height:48px;background:#ffffff70;left:50%;top:40px}.b1{left:8%;background:#ff35c8;animation-duration:17s}.b2{left:27%;background:#00f5ff;animation-duration:22s;animation-delay:4s}.b3{left:70%;background:#9b5cff;animation-duration:19s;animation-delay:2s}.b4{left:90%;background:#39ff9c;animation-duration:24s;animation-delay:7s}@keyframes floatUp{to{transform:translateY(-120vh) rotate(15deg)}}
+footer{text-align:center;color:#9293ad;padding:20px 0 35px;font-size:.85rem}.tiny{font-size:.82rem;color:#a7aac4}
+.hobby-card{min-height:185px;position:relative;overflow:hidden}
+.hobby-icon{font-size:2.1rem;display:inline-grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#00f5ff22,#ff35c822);border:1px solid #ffffff28;box-shadow:0 0 18px #00f5ff22;margin-bottom:12px}
+.game-card{min-height:330px;display:flex;flex-direction:column}
+.game-card .game-status{margin-top:auto;padding:12px;border-radius:12px;background:#070b1b;border:1px solid #ffffff18}
+.game-score{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.game-score span{padding:7px 10px;border-radius:10px;background:#ffffff0b;border:1px solid #ffffff1a}
+.coin-wrap{display:grid;place-items:center;padding:10px}
+.coin{width:105px;height:105px;border-radius:50%;display:grid;place-items:center;font-size:1.8rem;font-weight:900;color:#fff;background:radial-gradient(circle at 35% 30%,#ffe98a,#d88c19 65%,#8a4b08);border:6px double #fff0a8;box-shadow:0 0 22px #ffc44d88,inset 0 0 14px #7d3d00;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.coin.flip{transform:rotateY(1080deg) rotateX(360deg)}
+.game-actions{display:flex;gap:8px;flex-wrap:wrap}
+.game-actions .btn{flex:1}
+.bot-badge{display:inline-block;padding:5px 10px;border-radius:30px;border:1px solid #9b5cff88;background:#9b5cff18;color:#e4d3ff;font-size:.8rem}
+.profile-extras{padding-top:8px}
+.extras-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.extras-card{height:100%}
+.extras-card .section-title{font-size:1.55rem;margin-bottom:12px}
+.extras-intro{text-align:center;margin:0 0 12px}
+.social-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.social-stack .social{text-align:center;display:flex;align-items:center;justify-content:center;min-height:52px}
+.hobby-list{display:grid;gap:13px}
+.hobby-item{display:flex;align-items:flex-start;gap:13px;padding:12px;border:1px solid #ffffff20;border-radius:16px;background:#ffffff08}
+.hobby-item .hobby-icon{flex:0 0 48px;width:48px;height:48px;font-size:1.65rem;margin:0}
+.hobby-item h3{margin:2px 0 5px;font-size:1rem}
+.hobby-item p{margin:0;line-height:1.5;font-size:.9rem}
+
+@media(max-width:760px){.extras-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.neon-card{padding:24px 17px}.avatar{width:135px;height:135px}.social{flex:1 1 42%;text-align:center}.chatrow{flex-direction:column}.chatrow button{width:100%}}
+</style>
+</head>
+<body>
+<div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="balloon b4"></div>
+<header class="hero wrap">
+ <div class="neon-card">
+  <div class="tag">Welcome to my little universe ✦</div>
+  <img class="avatar" src="https://res.cloudinary.com/updxze5r/image/upload/f_auto,q_auto/25234" alt="Sadman Samir Snigdho" onerror="this.alt='Profile image could not load';this.style.background='#24204b'">
+  <h1>Sadman Samir Snigdho</h1>
+  <p class="bio">Student by day, professional overthinker by night. 😎<br>Welcome to my corner of the internet — explore, play a game, or have a weird little chat with my robot!</p>
+  <div class="chips"><span class="chip">🎓 Class: XI</span><span class="chip">🏫 B.N. College, Dhaka</span><span class="chip">📍 Mirpur-14, Dhaka Cantonment</span></div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="profile-extras">
+  <div class="grid extras-grid">
+   <article class="neon-card panel extras-card">
+    <h2 class="section-title">📱 Social Media & Contact</h2>
+    <p class="muted extras-intro">Connect with me on my social platforms.</p>
+    <nav class="socials social-stack" aria-label="Social media and contact links">
+     <a class="social" href="https://www.instagram.com/crazy_snigdho?lqvp=N3ltazBxaGllYm14" target="_blank" rel="noopener">📸 Instagram</a>
+     <a class="social" href="https://wa.me/8801345348513" target="_blank" rel="noopener">💬 WhatsApp</a>
+     <a class="social" href="https://www.tiktok.com/@alone_snigdho" target="_blank" rel="noopener">🎵 TikTok</a>
+     <a class="social" href="https://t.me/snigdhoafridi" target="_blank" rel="noopener">✈️ Telegram</a>
+    </nav>
+   </article>
+   <article class="neon-card panel extras-card">
+    <h2 class="section-title">💡 My Hobbies & Interests</h2>
+    <div class="hobby-list">
+     <div class="hobby-item"><span class="hobby-icon">💻</span><div><h3>Technology</h3><p class="muted">Exploring new technologies, gadgets, apps, and useful digital tools.</p></div></div>
+     <div class="hobby-item"><span class="hobby-icon">⌨️</span><div><h3>Programming & Coding</h3><p class="muted">Learning to code, experimenting with programming languages, and solving problems.</p></div></div>
+     <div class="hobby-item"><span class="hobby-icon">🌐</span><div><h3>Web Development</h3><p class="muted">Creating websites and turning creative ideas into interactive web projects.</p></div></div>
+     <div class="hobby-item"><span class="hobby-icon">🤖</span><div><h3>AI & Digital Innovation</h3><p class="muted">Discovering AI tools and finding creative ways to use technology in everyday life.</p></div></div>
+    </div>
+   </article>
+  </div>
+ </section>
+ <section>
+  <h2 class="section-title">🎮 Mini Game Zone</h2>
+  <div class="grid">
+   <article class="neon-card panel game-card">
+    <h3>✊ Rock • Paper • Scissors</h3><p class="muted">You vs SnigdhoBot. Best of luck, human!</p>
+    <div class="choices"><button class="btn" onclick="playRPS('Rock')">✊ Rock</button><button class="btn" onclick="playRPS('Paper')">✋ Paper</button><button class="btn" onclick="playRPS('Scissors')">✌️ Scissors</button></div>
+    <p id="rpsResult" class="game-status" aria-live="polite">Choose your move to start!</p>
+    <div class="game-score"><span>🧑 You: <b id="youScore">0</b></span><span>🤖 Bot: <b id="cpuScore">0</b></span><span>🤝 Draw: <b id="drawScore">0</b></span></div>
+    <button class="btn alt" onclick="resetRPS()">↻ Play Again / Reset</button>
+   </article>
+   <article class="neon-card panel game-card">
+    <h3>🪙 Lucky Coin Toss</h3><p class="muted">Heads na Tails? Call it before the coin flips!</p>
+    <div class="coin-wrap"><div id="coin" class="coin">?</div></div>
+    <div class="choices"><button class="btn" onclick="tossCoin('Heads')">👑 Heads</button><button class="btn alt" onclick="tossCoin('Tails')">⚡ Tails</button></div>
+    <p id="coinResult" class="game-status" aria-live="polite">Make your call, fortune hunter!</p>
+    <div class="game-score"><span>🏆 Wins: <b id="coinWins">0</b></span><span>😅 Losses: <b id="coinLosses">0</b></span></div>
+    <button class="btn alt" onclick="resetCoin()">↻ Reset Score</button>
+   </article>
+   <article class="neon-card panel game-card">
+    <h3>🔢 Guess the Number</h3><p class="muted">Computer picked a secret number from 1 to 20. Can you crack it?</p>
+    <input id="guessInput" type="number" min="1" max="20" placeholder="Enter your guess (1–20)">
+    <div class="game-actions"><button class="btn" onclick="checkGuess()">🎯 Guess!</button><button class="btn alt" onclick="newNumber()">New Round</button></div>
+    <p id="guessResult" class="game-status" aria-live="polite">Your detective career starts now.</p>
+    <div class="game-score"><span>🔍 Attempts: <b id="attempts">0</b></span></div>
+   </article>
+  </div>
+ </section>
+ <section>
+  <h2 class="section-title">🤖 SnigdhoBot — The Not-So-Serious AI</h2>
+  <div class="neon-card panel">
+   <p class="muted">Bot-er brain upgrade kora hoyeche! Naam mone rakhe, subject niye jiggesh kore, context dhore reply dey, joke mare — kintu majhe majhe beshi smart sajte giye nijer-i roast khay. 😁</p><span class="bot-badge">🧠 Comedy mode: ON</span>
+   <div id="chatlog" aria-live="polite"><div class="msg bot">Bot: Oi human! Ami SnigdhoBot. Age tomar naam bolo, nahole tomake “Mysterious Potato” bole dakbo! 🥔</div></div>
+   <div class="chatrow"><input id="chatInput" placeholder="Type something..." onkeydown="if(event.key==='Enter')sendMessage()"><button class="btn" onclick="sendMessage()">Send 🚀</button></div>
+   <div class="tiny">Tip: bolo “hi”, “amar naam ...”, “ami ki pori?”, “joke bolo”, “game”, ba “help”.</div>
+  </div>
+ </section>
+</main>
+<footer>Made with ⚡ • Sadman Samir Snigdho © <span id="year"></span></footer>
+<script>
+let you=0,cpu=0,draw=0,secret=rand(),tries=0,userName='',coinWins=0,coinLosses=0;
+document.getElementById('year').textContent=new Date().getFullYear();
+function playRPS(choice){
+ const options=['Rock','Paper','Scissors'],comp=options[Math.floor(Math.random()*3)];let result;
+ if(choice===comp){draw++;result='Draw! Same brain cell. 🤝'}
+ else if((choice==='Rock'&&comp==='Scissors')||(choice==='Paper'&&comp==='Rock')||(choice==='Scissors'&&comp==='Paper')){you++;result='YOU WIN! Bot-er confidence ekhon airplane mode-e. 😭'}
+ else{cpu++;result='Bot wins! Human, software update lagbe tomar. 🤖'}
+ document.getElementById('rpsResult').textContent=`You: ${choice} | SnigdhoBot: ${comp} — ${result}`;
+ document.getElementById('youScore').textContent=you;document.getElementById('cpuScore').textContent=cpu;document.getElementById('drawScore').textContent=draw;
+}
+function resetRPS(){you=cpu=draw=0;['youScore','cpuScore','drawScore'].forEach(id=>document.getElementById(id).textContent='0');document.getElementById('rpsResult').textContent='New match! Ebar dekhi ke champion. 🏆'}
+function rand(){return Math.floor(Math.random()*20)+1}
+function newNumber(){secret=rand();tries=0;document.getElementById('attempts').textContent='0';document.getElementById('guessInput').value='';document.getElementById('guessResult').textContent='New secret number selected. Go go go!';document.getElementById('guessInput').disabled=false}
+function checkGuess(){
+ const n=Number(document.getElementById('guessInput').value),out=document.getElementById('guessResult');
+ if(!Number.isInteger(n)||n<1||n>20){out.textContent='1–20 er moddhe ekta valid number dao, coding professor!';return}
+ if(document.getElementById('guessInput').disabled){out.textContent='Round shesh! New Round chap dao.';return}
+ tries++;document.getElementById('attempts').textContent=tries;
+ if(n===secret){out.textContent=`BULLSEYE! ${tries} attempt-e dhore felse! Detective Snigdho approves. 🏆`;document.getElementById('guessInput').disabled=true}
+ else out.textContent=n<secret?'Secret number tomar guess-er cheye boro! ⬆️':'Ektu komao, boss! ⬇️';
+}
+function tossCoin(call){
+ const coin=document.getElementById('coin'),result=document.getElementById('coinResult');
+ coin.classList.remove('flip');void coin.offsetWidth;coin.classList.add('flip');result.textContent='Coin ghurtese... fate loading... 🌀';
+ setTimeout(()=>{
+  const landed=Math.random()<.5?'Heads':'Tails';coin.textContent=landed==='Heads'?'H':'T';
+  coin.style.background=landed==='Heads'?'radial-gradient(circle at 35% 30%,#ffe98a,#d88c19 65%,#8a4b08)':'radial-gradient(circle at 35% 30%,#b9d7ff,#557bc8 65%,#263b7c)';
+  if(call===landed){coinWins++;result.textContent=`${landed}! You called it! Ajke tomar luck NASA level. 🚀`}
+  else{coinLosses++;result.textContent=`${landed}! Oops, you called ${call}. Coin tomar sathe betrayal korlo. 😂`}
+  document.getElementById('coinWins').textContent=coinWins;document.getElementById('coinLosses').textContent=coinLosses;
+ },650);
+}
+function resetCoin(){coinWins=coinLosses=0;document.getElementById('coinWins').textContent='0';document.getElementById('coinLosses').textContent='0';document.getElementById('coin').textContent='?';document.getElementById('coinResult').textContent='Score reset! Try your luck again.'}
+function addMsg(text,who){const d=document.createElement('div');d.className='msg '+who;d.textContent=(who==='user'?'You: ':'Bot: ')+text;const log=document.getElementById('chatlog');log.appendChild(d);log.scrollTop=log.scrollHeight}
+function botReply(raw){
+ const m=raw.trim(),low=m.toLowerCase();
+ const nameMatch=m.match(/(?:amar naam|amar nam|my name is|call me|i am|i'm)\s+([a-zA-Zঅ-৹][\wঅ-৹ -]{0,28})/i);
+ if(nameMatch&&!/(student|class|ki pori)/i.test(low)){userName=nameMatch[1].trim().split(/\s+/)[0];return `OHHH ${userName}! Naam save kore fellam ei chat-er jonno. Ekhon theke VIP treatment... bill ashbe pore. 😎`}
+ if(/(amar nam ki|what is my name|do you know my name)/i.test(low))return userName?`Tomar naam ${userName}! Dekhla? Amar memory ajke kaj kortese. 🧠`:'Ekhono naam bolo nai! Age introduce koro, celebrity.';
+ if(/(ki pori|what do i study|which class|amar class)/i.test(low))return 'Profile detective report: tumi Class XI, B.N. College, Dhaka. Ebar bolo — Science, Business Studies, naki Humanities? 👀';
+ if(/(science|business studies|humanities|arts|commerce)/i.test(low))return 'Oho! Interesting choice. Subject-gula tomake poray, naki tumi subject-gulake porao? 😂 Kon subject favourite?';
+ if(/(technology|tech|gadget|computer|laptop)/i.test(low))return 'TECH SQUAD! 💻 Notun gadget, software, AI — egula niye ghata-ghati korle amar processor-o nachte thake. Recent kon tech niye busy?';
+ if(/(programming|coding|code|javascript|python|html|css)/i.test(low))return 'Coder detected! ⌨️ Bug holo programmer-er shatru na, unpaid personal trainer. Tumi kon language niye kaj koro?';
+ if(/(website|web development|web design)/i.test(low))return 'Website builder! HTML diye structure, CSS diye style, JavaScript diye life — ar bug diye sleepless night. 😂';
+ if(/(ai|artificial intelligence|chatgpt|robot)/i.test(low))return 'AI niye kotha? Amar favourite topic! Ami ekhane local demo bot, tai internet-er live knowledge nai — but adda dite full ready. 🤖';
+ if(/(hobby|what do you like|tomar pochondo)/i.test(low))return 'Ami virtual snacks khai, coding kori, ar manusher typo dekhe emotional hoye jai. 😭 Tomar hobby ki?';
+ if(/(joke|funny|hasao|moja)/i.test(low))return 'Programmer-er relationship keno tiklo na? Prottek kothay BUG, ar shob fix korte giye duijon-i crash! 😂';
+ if(/(sad|mon kharap|kharap lagche|upset)/i.test(low))return 'Aww! Ki hoyeche? Ektu bolo, ami shunchi. Joke diye shob solve hoy na, but virtual cha dite pari. ☕';
+ if(/(bored|boring|eka lagche)/i.test(low))return 'Bored? Game Zone-e coin toss khelo! Heads hole tumi boss, tails hole coin boss. Simple democracy. 🪙';
+ if(/(love|crush|gf|bf)/i.test(low))return 'Amar crush holo 100% battery ar unlimited Wi-Fi. Tomar romantic subplot-er update ki? 💘';
+ if(/(hi|hello|hey|assalamu alaikum|salam)/i.test(low))return `Hey${userName?', '+userName:''}! 😎 Ki khobor? Ajke coding, porashona, naki life-er sathe wrestling?`;
+ if(/(thanks|thank you|dhonnobad)/i.test(low))return 'Welcome boss! Amar payment hisebe ekta virtual samosa pathao. 🥟';
+ if(/(who are you|tomar nam|ke tumi)/i.test(low))return 'Ami SnigdhoBot — 40% logic, 60% confidence, 100% unnecessary commentary. 🤖';
+ if(/(help|ki korte paro)/i.test(low))return 'Naam mone rakhte pari, tech/coding niye adda dite pari, class/subject jiggesh korte pari, joke dite pari, ar tomar mood bujhe reply try kori. Kintu exam-er question leak korte parbo na, ami bhalo robot. 😇';
+ if(/(bye|goodbye|tata)/i.test(low))return 'Tata! Code clean rekho, charger kache rekho, ar life-e semicolon miss koro na. 👋';
+ const generic=['Eita interesting! Ektu detail bolo — amar curiosity-r RAM full hoye jacche. 👀','Hmm… tomar kotha shunlam. Amar robot brain ekhon serious face practice kortese. 🤔','Ami 73% agree, 27% confused. Ektu example dile bujhte parbo! 😂','Plot twist! Ebar bolo, tarpor ki holo?','Ei bishoye amar PhD nai, kintu confidence ache. Aro bolo, boss! 😎','Tumi kotha bolo, ami virtual cha niye boshi. ☕'];
+ return generic[Math.floor(Math.random()*generic.length)];
+}
+function sendMessage(){const input=document.getElementById('chatInput'),msg=input.value.trim();if(!msg)return;addMsg(msg,'user');input.value='';setTimeout(()=>addMsg(botReply(msg),'bot'),320)}
+</script>
+</body></html>
